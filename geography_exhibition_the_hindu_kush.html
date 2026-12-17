@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geography Exhibition: The Hindu Kush</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Fraunces, Playfair Display, Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    // Configure museum palette (#FAF7F2, #1E1B18, #B45309) and font stacks
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF7F2',
+            creamWarm: '#F2ECE1',
+            charcoal: '#1E1B18',
+            charcoalSoft: '#2E2924',
+            amberAccent: '#B45309',
+            amberDark: '#92400E',
+            ochreGlow: '#D97706',
+          },
+          fontFamily: {
+            serif: ['"Fraunces"', '"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #1E1B18;
+    }
+
+    .hero-panel {
+      background-color: #1E1B18;
+      background-image:
+        radial-gradient(at 84% 18%, rgba(180, 83, 9, 0.28) 0px, transparent 52%),
+        radial-gradient(at 16% 85%, rgba(217, 119, 6, 0.22) 0px, transparent 55%),
+        linear-gradient(135deg, #1E1B18 0%, #2C2621 60%, #1E1B18 100%);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-amberAccent/25 selection:text-charcoal">
+
+  <!-- Exhibition Header -->
+  <header class="sticky top-0 z-40 bg-charcoal/95 backdrop-blur-md text-cream border-b border-amberAccent/40 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Exhibition Title & Emblem -->
+        <a href="#hero" class="flex items-center gap-3 group">
+          <div class="w-9 h-9 rounded-xl bg-amberAccent/20 border border-ochreGlow/50 flex items-center justify-center text-ochreGlow group-hover:bg-amberAccent group-hover:text-cream transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 19l7-12 4.5 7 2.5-4 4 9H3z" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-serif font-semibold text-base sm:text-lg tracking-wide block leading-tight">Geography Exhibition: The Hindu Kush</span>
+            <span class="text-[10px] uppercase tracking-[0.2em] text-ochreGlow block">Mountain Geology Exhibit</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-cream/85" aria-label="Primary Navigation">
+          <a href="#hero" class="hover:text-ochreGlow transition-colors">Overview</a>
+          <a href="#hindukush-features" class="hover:text-ochreGlow transition-colors">Features Anchor</a>
+          <a href="#section-a-formation" class="hover:text-ochreGlow transition-colors">Section A: Formation</a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" class="md:hidden p-2 rounded-lg text-cream hover:bg-white/10 transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-charcoal border-t border-ochreGlow/25 px-4 pt-2 pb-4 space-y-1.5">
+      <a href="#hero" class="block py-2 px-3 rounded-lg hover:bg-white/10 text-sm">Overview</a>
+      <a href="#hindukush-features" class="block py-2 px-3 rounded-lg hover:bg-white/10 text-sm">Features Anchor</a>
+      <a href="#section-a-formation" class="block py-2 px-3 rounded-lg hover:bg-white/10 text-sm">Section A: Formation</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-panel text-cream py-16 sm:py-24 relative overflow-hidden">
+      <!-- Subtle Mountain Contour Silhouette -->
+      <svg class="absolute right-0 bottom-0 w-[540px] max-w-full opacity-15 pointer-events-none" viewBox="0 0 540 220" fill="none" aria-hidden="true">
+        <path d="M0 220 L115 95 L205 160 L330 50 L445 145 L540 80 V220 H0 Z" fill="#FAF7F2" />
+        <path d="M0 220 L85 145 L180 195 L295 105 L415 180 L540 125 V220 H0 Z" fill="#B45309" />
+      </svg>
+
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-ochreGlow/45 text-ochreGlow text-xs uppercase tracking-[0.2em] font-medium mb-5">
+            <span class="w-2 h-2 rounded-full bg-ochreGlow"></span>
+            Tectonic &amp; Rock Record
+          </div>
+
+          <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight mb-5">
+            Geography Exhibition: <span class="text-ochreGlow italic font-normal">The Hindu Kush</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-cream/85 leading-relaxed mb-7">
+            Explore the geological origins of the Hindu Kush mountain system—shaped by plate collision, folding, faulting, and uplift over millions of years with metamorphic and igneous rocks.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="https://india-geography-exhibition.netlify.app/#hindukush-features" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-amberAccent text-cream font-semibold text-sm hover:bg-amberDark transition-colors shadow-sm">
+              India Geography Exhibition (#hindukush-features) ↗
+            </a>
+            <a href="#hindukush-features" class="px-5 py-2.5 rounded-full bg-white/10 border border-ochreGlow/50 text-cream font-semibold text-sm hover:bg-white/20 transition-colors">
+              Jump to #hindukush-features
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated #hindukush-features Anchor Section with Interactive Tabs & Cards -->
+    <section id="hindukush-features" class="pt-14 sm:pt-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-20">
+      <div class="bg-creamWarm rounded-3xl border border-amberAccent/30 p-6 sm:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-amberAccent/20">
+          <div>
+            <span class="text-xs uppercase tracking-[0.2em] text-amberAccent font-semibold">Anchor Section • #hindukush-features</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal mt-1">Hindu Kush Features</h2>
+            <p class="text-sm text-charcoal/80 mt-1.5 leading-relaxed">
+              Browse the five formation items via interactive tabs or cards linked to
+              <a href="https://india-geography-exhibition.netlify.app/#hindukush-features" target="_blank" rel="noopener noreferrer" class="text-amberDark font-semibold underline decoration-amberAccent underline-offset-4 hover:text-amberAccent">
+                https://india-geography-exhibition.netlify.app/#hindukush-features ↗
+              </a>.
+            </p>
+          </div>
+          <a href="https://india-geography-exhibition.netlify.app/#hindukush-features" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-charcoal text-cream text-xs sm:text-sm font-semibold hover:bg-amberAccent transition-colors shrink-0 self-start sm:self-center">
+            Open External Exhibit ↗
+          </a>
+        </div>
+
+        <!-- Interactive Tabs Bar -->
+        <div class="mt-6">
+          <div id="hk-tabs" role="tablist" aria-label="Hindu Kush Formation Items" class="flex flex-wrap gap-2">
+            <button type="button" role="tab" aria-selected="true" data-hk-tab="0" class="hk-tab-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-amberAccent text-cream shadow-sm transition-colors">
+              1. Geological Age
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-hk-tab="1" class="hk-tab-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-charcoal border border-amberAccent/25 hover:border-amberAccent transition-colors">
+              2. Plate Collision
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-hk-tab="2" class="hk-tab-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-charcoal border border-amberAccent/25 hover:border-amberAccent transition-colors">
+              3. Fold, Fault &amp; Rise
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-hk-tab="3" class="hk-tab-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-charcoal border border-amberAccent/25 hover:border-amberAccent transition-colors">
+              4. Millions of Years
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-hk-tab="4" class="hk-tab-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-charcoal border border-amberAccent/25 hover:border-amberAccent transition-colors">
+              5. Metamorphic &amp; Igneous Rocks
+            </button>
+          </div>
+
+          <!-- Active Tab Detail Panel -->
+          <div id="hk-tab-panel" role="tabpanel" class="mt-4 p-5 rounded-2xl bg-white border border-amberAccent/30 shadow-sm flex items-start gap-4">
+            <span id="hk-active-badge" class="w-8 h-8 rounded-full bg-amberAccent text-cream text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+            <div>
+              <span id="hk-active-label" class="text-[11px] uppercase tracking-widest text-amberAccent font-semibold block">Item 01 • Geological Age</span>
+              <p id="hk-active-text" class="text-sm sm:text-base font-medium text-charcoal mt-1 leading-relaxed">
+                The Hindu Kush is a young mountain system in geological terms.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Five Formation Cards Grid -->
+        <div id="hk-cards-grid" class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <button type="button" data-hk-card="0" class="hk-feature-card text-left p-4 rounded-2xl bg-white border-2 border-amberAccent shadow-sm transition-all cursor-pointer">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-charcoal text-cream text-xs font-bold">01</span>
+              <span class="text-[11px] uppercase tracking-wider font-semibold text-amberAccent">Geological Age</span>
+            </div>
+            <p class="text-sm font-medium text-charcoal leading-relaxed">
+              The Hindu Kush is a young mountain system in geological terms.
+            </p>
+          </button>
+
+          <button type="button" data-hk-card="1" class="hk-feature-card text-left p-4 rounded-2xl bg-white border border-amberAccent/25 hover:border-amberAccent transition-all cursor-pointer">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-charcoal text-cream text-xs font-bold">02</span>
+              <span class="text-[11px] uppercase tracking-wider font-semibold text-amberAccent">Plate Collision</span>
+            </div>
+            <p class="text-sm font-medium text-charcoal leading-relaxed">
+              It developed due to tectonic movements associated with the collision of the Indian and Eurasian plates.
+            </p>
+          </button>
+
+          <button type="button" data-hk-card="2" class="hk-feature-card text-left p-4 rounded-2xl bg-white border border-amberAccent/25 hover:border-amberAccent transition-all cursor-pointer">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-charcoal text-cream text-xs font-bold">03</span>
+              <span class="text-[11px] uppercase tracking-wider font-semibold text-amberAccent">Fold, Fault &amp; Rise</span>
+            </div>
+            <p class="text-sm font-medium text-charcoal leading-relaxed">
+              The collision caused rocks to fold, fault, and rise.
+            </p>
+          </button>
+
+          <button type="button" data-hk-card="3" class="hk-feature-card text-left p-4 rounded-2xl bg-white border border-amberAccent/25 hover:border-amberAccent transition-all cursor-pointer">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-charcoal text-cream text-xs font-bold">04</span>
+              <span class="text-[11px] uppercase tracking-wider font-semibold text-amberAccent">Millions of Years</span>
+            </div>
+            <p class="text-sm font-medium text-charcoal leading-relaxed">
+              The mountains continued developing over millions of years.
+            </p>
+          </button>
+
+          <button type="button" data-hk-card="4" class="hk-feature-card text-left p-4 rounded-2xl bg-white border border-amberAccent/25 hover:border-amberAccent transition-all cursor-pointer sm:col-span-2 lg:col-span-2">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-charcoal text-cream text-xs font-bold">05</span>
+              <span class="text-[11px] uppercase tracking-wider font-semibold text-amberAccent">Metamorphic &amp; Igneous Rocks</span>
+            </div>
+            <p class="text-sm font-medium text-charcoal leading-relaxed">
+              They contain metamorphic and igneous rocks.
+            </p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section AFormation -->
+    <section id="section-a-formation" class="py-12 sm:py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-20">
+      <div class="bg-white rounded-3xl shadow-sm border border-amberAccent/30 p-6 sm:p-10">
+        <div class="pb-6 border-b border-creamWarm mb-8">
+          <span class="text-xs uppercase tracking-[0.2em] text-amberAccent font-semibold">Formation Record</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-charcoal mt-1">Section AFormation</h2>
+        </div>
+
+        <ol class="space-y-4 text-sm sm:text-base text-charcoal/90">
+          <!-- Point 1 -->
+          <li class="p-4 sm:p-5 rounded-2xl bg-cream border border-charcoal/10 flex items-start gap-4">
+            <span class="w-8 h-8 rounded-full bg-charcoal text-cream text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+            <p class="font-medium leading-relaxed">The Hindu Kush is a young mountain system in geological terms.</p>
+          </li>
+
+          <!-- Point 2 -->
+          <li class="p-4 sm:p-5 rounded-2xl bg-cream border border-charcoal/10 flex items-start gap-4">
+            <span class="w-8 h-8 rounded-full bg-charcoal text-cream text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+            <p class="font-medium leading-relaxed">It developed due to tectonic movements associated with the collision of the Indian and Eurasian plates.</p>
+          </li>
+
+          <!-- Point 3 -->
+          <li class="p-4 sm:p-5 rounded-2xl bg-cream border border-charcoal/10 flex items-start gap-4">
+            <span class="w-8 h-8 rounded-full bg-charcoal text-cream text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+            <p class="font-medium leading-relaxed">The collision caused rocks to fold, fault, and rise.</p>
+          </li>
+
+          <!-- Point 4 -->
+          <li class="p-4 sm:p-5 rounded-2xl bg-cream border border-charcoal/10 flex items-start gap-4">
+            <span class="w-8 h-8 rounded-full bg-charcoal text-cream text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">4</span>
+            <p class="font-medium leading-relaxed">The mountains continued developing over millions of years.</p>
+          </li>
+
+          <!-- Point 5 -->
+          <li class="p-4 sm:p-5 rounded-2xl bg-cream border border-charcoal/10 flex items-start gap-4">
+            <span class="w-8 h-8 rounded-full bg-charcoal text-cream text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">5</span>
+            <p class="font-medium leading-relaxed">They contain metamorphic and igneous rocks.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal text-cream border-t border-ochreGlow/35 py-8">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-cream/80">
+      <span class="font-serif font-semibold text-ochreGlow text-base">Geography Exhibition: The Hindu Kush</span>
+      <a href="https://india-geography-exhibition.netlify.app/#hindukush-features" target="_blank" rel="noopener noreferrer" class="hover:text-ochreGlow underline underline-offset-4 transition-colors">
+        https://india-geography-exhibition.netlify.app/#hindukush-features ↗
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    // Handle mobile menu toggle and interactive tabs/cards with error safety
+    try {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+          });
+        });
+      }
+
+      const formationItems = [
+        {
+          num: '1',
+          label: 'Item 01 • Geological Age',
+          text: 'The Hindu Kush is a young mountain system in geological terms.'
+        },
+        {
+          num: '2',
+          label: 'Item 02 • Plate Collision',
+          text: 'It developed due to tectonic movements associated with the collision of the Indian and Eurasian plates.'
+        },
+        {
+          num: '3',
+          label: 'Item 03 • Fold, Fault & Rise',
+          text: 'The collision caused rocks to fold, fault, and rise.'
+        },
+        {
+          num: '4',
+          label: 'Item 04 • Millions of Years',
+          text: 'The mountains continued developing over millions of years.'
+        },
+        {
+          num: '5',
+          label: 'Item 05 • Metamorphic & Igneous Rocks',
+          text: 'They contain metamorphic and igneous rocks.'
+        }
+      ];
+
+      const tabButtons = document.querySelectorAll('.hk-tab-btn');
+      const featureCards = document.querySelectorAll('.hk-feature-card');
+      const activeBadge = document.getElementById('hk-active-badge');
+      const activeLabel = document.getElementById('hk-active-label');
+      const activeText = document.getElementById('hk-active-text');
+
+      function selectFormationItem(index) {
+        const item = formationItems[index];
+        if (!item) return;
+
+        if (activeBadge) activeBadge.textContent = item.num;
+        if (activeLabel) activeLabel.textContent = item.label;
+        if (activeText) activeText.textContent = item.text;
+
+        tabButtons.forEach((btn, idx) => {
+          const isSelected = idx === index;
+          btn.setAttribute('aria-selected', String(isSelected));
+          if (isSelected) {
+            btn.className = 'hk-tab-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-amberAccent text-cream shadow-sm transition-colors';
+          } else {
+            btn.className = 'hk-tab-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-charcoal border border-amberAccent/25 hover:border-amberAccent transition-colors';
+          }
+        });
+
+        featureCards.forEach((card, idx) => {
+          const isSelected = idx === index;
+          const spanClass = idx === 4 ? ' sm:col-span-2 lg:col-span-2' : '';
+          if (isSelected) {
+            card.className = `hk-feature-card text-left p-4 rounded-2xl bg-white border-2 border-amberAccent shadow-sm transition-all cursor-pointer${spanClass}`;
+          } else {
+            card.className = `hk-feature-card text-left p-4 rounded-2xl bg-white border border-amberAccent/25 hover:border-amberAccent transition-all cursor-pointer${spanClass}`;
+          }
+        });
+      }
+
+      tabButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.getAttribute('data-hk-tab'));
+          selectFormationItem(idx);
+        });
+      });
+
+      featureCards.forEach((card) => {
+        card.addEventListener('click', () => {
+          const idx = Number(card.getAttribute('data-hk-card'));
+          selectFormationItem(idx);
+        });
+      });
+    } catch (err) {
+      console.error('Exhibition interaction error:', err);
+    }
+  </script>
+</body>
+</html>
